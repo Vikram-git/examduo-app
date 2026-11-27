@@ -32,6 +32,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "3aea0266-0269-4408-a869-f2a59e41fd5b"
+      }
+    },
+    "owner": "vikram1712"
   }
 }
